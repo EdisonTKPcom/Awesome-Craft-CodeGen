@@ -168,7 +168,7 @@ Tools that generate applications or user interfaces from a prompt, a screenshot 
 
 ## IDE autocomplete and assistants
 
-Editor plugins and self-hosted assistants for inline completion and chat. Continue and Tabby are also listed in Awesome Craft GitHub, and Continue is also listed in Awesome Craft Agents.
+Editor plugins and self-hosted assistants for inline completion and chat. Continue and Tabby are also listed in Awesome Craft GitHub, and Continue is also listed in Awesome Craft Agents. AI Engineer Coach, a Visual Studio Code extension that reviews local AI coding-session logs and also runs as a canvas in the GitHub Copilot app, is listed in Awesome Craft Copilot.
 
 - [Avante.nvim](https://github.com/avante-corp/avante.nvim) - A Neovim plugin designed to emulate the behaviour of the Cursor AI IDE, with AI-driven suggestions that can be applied to source files. The repository was previously published as yetone/avante.nvim. Also listed in Awesome Craft GitHub. ![Stars](https://img.shields.io/github/stars/avante-corp/avante.nvim?style=flat-square&label=%E2%AD%90)
 - [Continue](https://github.com/continuedev/continue) - A coding agent available as a CLI, a Visual Studio Code extension and a JetBrains plugin. The README says the continuedev/continue repository is no longer actively maintained and is read-only, and that a final 2.0.0 release was published. Also listed in Awesome Craft Agents and Awesome Craft GitHub. This snapshot last saw a push on 2026-07-21. ![Stars](https://img.shields.io/github/stars/continuedev/continue?style=flat-square&label=%E2%AD%90)
