@@ -247,6 +247,11 @@ C = [
             "A free, local-first editor where designers craft experiences in code. The source code is distributed under Apache 2.0.",
         ),
         (
+            "Open Lovable",
+            "firecrawl/open-lovable",
+            "An example app by the Firecrawl team for chatting with an AI to build React apps. A Firecrawl API key and an LLM provider key are required, plus a Vercel or E2B sandbox.",
+        ),
+        (
             "OpenHands",
             "OpenHands/OpenHands",
             "A self-hosted developer control center for coding agents and automations, able to run OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode or any ACP-compatible agent. Also listed in Awesome Craft Agents.",

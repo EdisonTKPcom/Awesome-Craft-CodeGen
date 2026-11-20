@@ -6,9 +6,9 @@
 
 <img src="assets/craft-codegen.svg" alt="Pixel-art workshop with a code-editor crate, a token-to-code pipeline and a test board on a workbench, labelled CRAFT CODEGEN" width="100%">
 
-![Tools](https://img.shields.io/badge/tools-55-6366f1?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-56-6366f1?style=for-the-badge)
 [![Categories](https://img.shields.io/badge/categories-9-0ea5e9?style=for-the-badge)](#contents)
-[![Combined stars](https://img.shields.io/badge/combined_stars-2.30M-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
+[![Combined stars](https://img.shields.io/badge/combined_stars-2.33M-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-CodeGen?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-CodeGen/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/EdisonTKPcom/Awesome-Craft-CodeGen?style=for-the-badge&color=ec4899)](https://github.com/EdisonTKPcom/Awesome-Craft-CodeGen/commits/main)
 
@@ -41,11 +41,11 @@ Open-source tools can now cover a large part of a code-generation workflow: open
 
 <table>
 <tr>
-<td align="center"><h2><span class="ev-fact">55</span></h2>listed projects</td>
+<td align="center"><h2><span class="ev-fact">56</span></h2>listed projects</td>
 <td align="center"><h2><span class="ev-fact">9</span></h2>categories</td>
-<td align="center"><h2><span class="ev-est">2.30M</span></h2>combined GitHub stars</td>
-<td align="center"><h2><span class="ev-est">317.8k</span></h2>combined forks</td>
-<td align="center"><h2><span class="ev-est">26/55</span></h2>pushed in the last 30 days</td>
+<td align="center"><h2><span class="ev-est">2.33M</span></h2>combined GitHub stars</td>
+<td align="center"><h2><span class="ev-est">323.3k</span></h2>combined forks</td>
+<td align="center"><h2><span class="ev-est">26/56</span></h2>pushed in the last 30 days</td>
 <td align="center"><h2><span class="ev-fact">8</span></h2>languages</td>
 </tr>
 </table>
@@ -66,8 +66,8 @@ This snapshot's dashboard has no GOAL figures. None of the dashboard numbers com
 - Star counts, fork counts, licences and archived flags are <span class="ev-fact">FACT</span> values from each project's public GitHub repository page on 2026-11-17. The unauthenticated GitHub REST API was rate-limited on the machine that built this snapshot, so those pages were used instead of `GET /repos`.
 - Last-push dates are <span class="ev-fact">FACT</span> values from each repository's commits Atom feed on 2026-11-17. Existence of every GitHub URL was checked with `git ls-remote`.
 - Primary languages are <span class="ev-fact">FACT</span> values from the shields.io GitHub linguist language badge on 2026-11-17. Repositories with no detectable language are omitted from the language count.
-- Combined stars (<span class="ev-est">2.30M</span>) and combined forks (<span class="ev-est">317.8k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (55 of 55 entries for stars, 55 of 55 for forks).
-- Pushed in the last 30 days (<span class="ev-est">26/55</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-18. The denominator is the number of entries for which a date was counted.
+- Combined stars (<span class="ev-est">2.33M</span>) and combined forks (<span class="ev-est">323.3k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (56 of 56 entries for stars, 56 of 56 for forks).
+- Pushed in the last 30 days (<span class="ev-est">26/56</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-18. The denominator is the number of entries for which a date was counted.
 - Language and category counts, and the licence badges, are <span class="ev-est">ESTIMATE</span>s of FACT fields. Star badges next to each entry update live and may differ from this snapshot.
 
 ### 🏆 Leaderboard
@@ -99,7 +99,7 @@ pie showData
     "Open code models" : 41903
     "DeepSeek models and tooling" : 554347
     "Coding harnesses" : 659038
-    "App and UI generators" : 322251
+    "App and UI generators" : 351186
     "IDE autocomplete and assistants" : 92332
     "Code review, tests and docs" : 25012
     "Local serving for code models" : 458779
@@ -109,7 +109,7 @@ pie showData
 
 ### Licences
 
-![MIT](https://img.shields.io/badge/MIT-28-64748b?style=flat-square) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-20-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-4-64748b?style=flat-square) ![None](https://img.shields.io/badge/None-1-64748b?style=flat-square) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-1-64748b?style=flat-square) ![CC0-1.0](https://img.shields.io/badge/CC0--1.0-1-64748b?style=flat-square)
+![MIT](https://img.shields.io/badge/MIT-29-64748b?style=flat-square) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-20-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-4-64748b?style=flat-square) ![None](https://img.shields.io/badge/None-1-64748b?style=flat-square) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-1-64748b?style=flat-square) ![CC0-1.0](https://img.shields.io/badge/CC0--1.0-1-64748b?style=flat-square)
 
 These badge counts are ESTIMATE tallies of the SPDX identifier GitHub returned for each repository. "Custom" or "None" means GitHub could not match a standard SPDX licence. Where a licence file in the tree could be read, the entry text names it. Read each project licence, and the licence of any model weights, before you use a code-generation tool or download a checkpoint. GitHub Copilot clients, which may use GitHub's terms rather than an OSI licence, are listed in Awesome Craft GitHub.
 
@@ -162,6 +162,7 @@ Tools that generate applications or user interfaces from a prompt, a screenshot 
 - [Dyad](https://github.com/dyad-sh/dyad) - A local, open-source AI app builder that runs on your machine. Content outside src/pro/ is Apache 2.0; content under src/pro/ uses the Functional Source License 1.1 with a later Apache-2.0 conversion, which is not an OSI licence. ![Stars](https://img.shields.io/github/stars/dyad-sh/dyad?style=flat-square&label=%E2%AD%90)
 - [gpt-engineer](https://github.com/AntonOsika/gpt-engineer) - A CLI platform for experimenting with code generation. The repository has been archived. The gpt-engineer-org/gpt-engineer URL redirects here. This snapshot last saw a push on 2024-11-17. ![Stars](https://img.shields.io/github/stars/AntonOsika/gpt-engineer?style=flat-square&label=%E2%AD%90)
 - [Onlook](https://github.com/onlook-dev/onlook) - A free, local-first editor where designers craft experiences in code. The source code is distributed under Apache 2.0. ![Stars](https://img.shields.io/github/stars/onlook-dev/onlook?style=flat-square&label=%E2%AD%90)
+- [Open Lovable](https://github.com/firecrawl/open-lovable) - An example app by the Firecrawl team for chatting with an AI to build React apps. A Firecrawl API key and an LLM provider key are required, plus a Vercel or E2B sandbox. ![Stars](https://img.shields.io/github/stars/firecrawl/open-lovable?style=flat-square&label=%E2%AD%90)
 - [OpenHands](https://github.com/OpenHands/OpenHands) - A self-hosted developer control center for coding agents and automations, able to run OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode or any ACP-compatible agent. Also listed in Awesome Craft Agents. ![Stars](https://img.shields.io/github/stars/OpenHands/OpenHands?style=flat-square&label=%E2%AD%90)
 - [OpenUI](https://github.com/wandb/openui) - A tool that lets you describe a UI and see it rendered live, and convert the result to React, Svelte or Web Components. The README says the repository is no longer maintained and invites forks. This snapshot last saw a push on 2026-06-30. ![Stars](https://img.shields.io/github/stars/wandb/openui?style=flat-square&label=%E2%AD%90)
 - [Screenshot to Code](https://github.com/abi/screenshot-to-code) - Converts screenshots, mockups, Figma designs and screen recordings into functional code using AI. ![Stars](https://img.shields.io/github/stars/abi/screenshot-to-code?style=flat-square&label=%E2%AD%90)
